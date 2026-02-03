@@ -1,0 +1,261 @@
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <div class="container">
+        <div class="heading">
+            <div class="logo">
+                <img src="logo.webp" alt="">
+            </div>
+            <div class="uniname">
+                <h1>UNIVERSITY OF ENGINEERING AND TECHNOLOGY, LAHORE</h1>
+            </div>
+
+
+        </div>
+        <div class="border-line"></div>
+        <div class="heading1">
+            <h1>Student Admission / Registration</h1>
+        </div>
+
+        <div class="main">
+            <form action="action.php" method="POST">
+                <div class="row">
+                    <h1><span>Student Information</span></h1>
+                    <div class="div1">
+                        <label for="fname"><b>Full Name :</b> <span class="error">*</span></label><br>
+                        <input  type="text" id="fname" name="name" placeholder="Enter Your Name" required>
+                        <br>
+                        <label for="gender"><b>Gender :</b></label><br>
+                        <select name="gender" id="gender">
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        <br>
+                        <label for="religion"><b>Religion :</b></label><br>
+                        <select name="religion" id="religion">
+                            <option value="Muslim">Muslim</option>
+                            <option value="Hindu">Hindu</option>
+                            <option value="Christian">Christan</option>
+                            <option value="Jew">jew</option>
+                            <option value="Other">Others</option>
+                        </select>
+                        <br>
+                        <label for="email"><b>Email :</b><span class="error">*</span></label><br>
+                        <input type="email" id="email" placeholder="example123@gmail.com" name="email" required>
+                        <br>
+                        <label for="cnic"><b>CNIC No:</b><span class="error">*</span></label><br>
+                        <input type="tel" name="cnic" id="cnic" placeholder="XXXXX-XXXXXX-X"
+                            pattern="[0-9]{5}-[0-9]{7}-[0-9]{1}" required>
+
+                    </div>
+                    <div class="div2">
+                        <label for="dob"><b>Date Of Birth :</b><span class="error">*</span></label><br>
+                        <input type="date" name="dob" id="dob" required><br>
+                        <label for="blood-group"><b>Blood Group :</b></label><br>
+                        <select name="blood-group" id="blood-group">
+                            <option value="A+">A+</option>
+                            <option value="A-">A-</option>
+                            <option value="B+">B+</option>
+                            <option value="B-">B-</option>
+                            <option value="AB+">AB+</option>
+                            <option value="AB-">AB-</option>
+                            <option value="O+">O+</option>
+                            <option value="O-">O-</option>
+                        </select>
+                        <br>
+                        <label for="category"><b>Admission Category :</b></label><br>
+                        <select name="category" id="category">
+                            <option value="Open Merit">Open Merit</option>
+                            <option value="Sports">Sports</option>
+                            <option value="Minority">Minority</option>
+                            <option value="Self Finanace">Self Finance</option>
+                        </select>
+                        <br>
+                        <label for="phone"><b>Phone No :</b><span class="error">*</span></label><br>
+                        <input type="tel" id="phone_no" name="phone_no" placeholder="+92XXX-XXXXXXX" required>
+                        <br>
+                        <label for="whatsapp_no"><b>Whatsapp No :</b><span class="error">*</span></label><br>
+                        <input type="tel" name="whatsapp_no" id="whatsapp_no" placeholder="+92XXX-XXXXXXX" required>
+
+                    </div>
+                    <div class="row">
+                        <h1><span>Adress Information</span></h1>
+                        <div class="div1">
+                            <label for="state"><b>State :</b></label><br>
+                            <select name="state" id="state">
+                                <option value="Punjab">Punjab</option>
+                                <option value="Sindh">Sindh</option>
+                                <option value="Balochistan">Balochistan</option>
+                                <option value="KPK">KPK</option>
+                                <option value="Gilgit">Gilgit</option>
+                            </select>
+                            <br>
+
+
+                        </div>
+
+                        <div class="div2">
+                            <label for="city"><b>City :</b><span class="error">*</span></label><br>
+                            <input type="text" id="city" name="city" required>
+                        </div>
+
+                    </div>
+                    <div class="row">
+                        <label for="Adress" style="font-size: larger;"><b>Full Adress :</b><span class="error">*</span></label><br>
+                        <textarea name="Adress" rows="4" id="Adress" required></textarea>
+                    </div>
+                    <div class="row">
+                        <h1><span>Parent / Guardian Information</span></h1>
+
+                        <div class="div1">
+                            <label for="father_name"><b>Father Name :</b><span class="error">*</span></label><br>
+                            <input type="text" id="father_name" name="father_name" placeholder="Enter Father Name" required>
+                            <br>
+
+                            <label for="father_occupation"><b>Father Occupation :</b></label><br>
+                            <input type="text" id="father_occupation" name="father_occupation"
+                                placeholder="Enter Father Occupation">
+                            <br>
+
+                            <label for="father_phone"><b>Father Phone No :</b><span class="error">*</span></label><br>
+                            <input type="tel" id="father_phone" name="father_phone" placeholder="+92XXX-XXXXXXX" required>
+                            <br>
+
+                            <label for="guardian_name"><b>Guardian Name :</b><span class="error">*</span></label><br>
+                            <input type="text" id="guardian_name" name="guardian_name"
+                                placeholder="Enter Guardian Name" required>
+                            <br>
+
+
+                        </div>
+
+                        <div class="div2">
+                            <label for="mother_name"><b>Mother Name :</b><span class="error">*</span></label><br>
+                            <input type="text" id="mother_name" name="mother_name" placeholder="Enter Mother Name" required>
+                            <br>
+
+                            <label for="mother_occupation"><b>Mother Occupation :</b></label><br>
+                            <input type="text" id="mother_occupation" name="mother_occupation"
+                                placeholder="Enter Mother Occupation">
+                            <br>
+
+                            <label for="mother_phone"><b>Mother Phone No :</b></label><br>
+                            <input type="tel" id="mother_phone" name="mother_phone" placeholder="+92XXX-XXXXXXX">
+                            <label for="guardian_relation"><b>Guardian Relation :</b><span class="error">*</span></label><br>
+                            <input type="text" id="guardian_relation" name="guardian_relation"
+                                placeholder="e.g. Uncle, Brother" required>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <h1><span>Academic Details</span></h1>
+
+                        <div class="div1">
+                            <label for="previous_school"><b>Previous School :</b><span class="error">*</span></label><br>
+                            <input type="text" id="previous_school" name="previous_school"
+                                placeholder="Enter Previous School Name" required>
+                            <br>
+
+                            <label for="previous_class"><b>Previous Class :</b><span class="error">*</span></label><br>
+                            <select name="previous_class" id="previous_class" required>
+                                <option value="FSc pre Eng">Pre Engineering</option>
+                                <option value="ICS">ICS</option>
+                                <option value="General Science">General Science</option>
+                                <option value="A Level">A Level</option>
+                            </select>
+                            <br>
+
+                            <label for="tc_no"><b>Transfer Certificate No :</b><span class="error">*</span></label><br>
+                            <input type="text" id="tc_no" name="transfer_certificate_no" placeholder="Enter TC Number" required>
+                            <br>
+
+                            <label for="admission_class"><b>Admission Class :</b><span class="error">*</span></label><br>
+                            <select name="admission_class" id="" required>
+                                <option value="AI">AI</option>
+                                <option value="CS">CS</option>
+                                <option value="EE">EE</option>
+                            </select>
+                            <br>
+                            <label for="photo_path"><b>Upload Photo :</b><span class="error">*</span></label><br>
+                            <input type="file" name="photo_path" required>
+
+                        </div>
+
+                        <div class="div2">
+                            <label for="section"><b>Section :</b><span class="error">*</span></label><br>
+                            <input type="text" id="section" name="section" placeholder="e.g. A, B, C">
+                            <br>
+
+                            <label for="admission_date"><b>Admission Date :</b><span class="error">*</span></label><br>
+                            <input type="date" id="admission_date" name="admission_date">
+                            <br>
+
+                            <label for="admission_type"><b>Admission Type :</b></label><br>
+                            <select name="admission_type" id="admission_type">
+                                <option value="Regular">Regular</option>
+                                <option value="Transfer">Transfer</option>
+                                <option value="Readmission">Readmission</option>
+                            </select>
+                            <br>
+
+                            <label for="fees_category"><b>Fees Category :</b></label><br>
+                            <select name="fees_category" id="fees_category">
+                                <option value="Normal">Normal</option>
+                                <option value="Scholarship">Scholarship</option>
+                                <option value="Concession">Concession</option>
+                            </select><br>
+                            <label for="signature_path"><b>Upload Signature :</b><span class="error">*</span></label><br>
+                            <input type="file" name="signature_path" required>
+
+                        </div>
+                    </div>
+                    <div class="btn">
+                            <input type="submit" >
+                            </div>
+
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+            </form>
+                </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

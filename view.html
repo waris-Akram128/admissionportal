@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="view.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+</head>
+
+
+<body style="background-color:rgb(1, 1, 64);">
+
+    <div class="container">
+        <div class="heading">
+            <div class="logo">
+                <img src="logo.webp" alt="">
+            </div>
+            <div class="uniname">
+                <h1>UNIVERSITY OF ENGINEERING AND TECHNOLOGY, LAHORE</h1>
+            </div>
+
+
+        </div>
+        <div class="border-line"></div>
+        <div class="heading1">
+            <h1>Students View Page </h1>
+        </div>
+    </div>
+
+    <div class="container2">
+
+        <div class="card">
+            <form action="view.php" method="POST" >
+                <label for="Search"><b>Search By :</b></label><br>
+                <select name="search_by" id="Search" onchange="hideone()">
+                    <option value="">---select---</option>
+                    <option value="byname">By Name</option>
+                    <option value="byCategory">By Category</option>
+                </select>
+                <br>
+
+                <div id="name">
+                    <label for="name"><b>Name :</b></label><br>
+                    <input type="text" placeholder="Enter Your Name " name="name"><br>
+                </div>
+
+                <div id="category">
+                    <label for="category"><b>Category :</b></label><br>
+                    <select name="category">
+                        <option value="">---select---</option>
+                        <option value="Open Merit">Open Merit</option>
+                        <option value="Sports">Sports</option>
+                        <option value="Minority">Minority</option>
+                        <option value="Self Finanace">Self Finance</option>
+                    </select>
+                </div>
+                <input type="submit" id="submit" >
+
+
+            </form>
+        </div>
+
+
+    </div>
+    <div class="fotter">
+        <p>2025-AI-42 | 2025-AI-48 | 2025-AI-54| 2025-AI-55</p>
+        <p>© 2026 Admission Portal . All rights reserved</p>
+    </div>
+
+
+
+
+
+
+    <script>
+        let submit = document.getElementById("submit");
+        let name = document.getElementById("name");
+        let category = document.getElementById("category");
+        let search_by = document.getElementById("Search");
+
+
+        function hideone() {
+            if (search_by.value == "byname") {
+                category.style.display = "none";
+                name.style.display = "block";
+                submit.style.display = "block";
+            }
+            if (search_by.value == "byCategory") {
+                name.style.display = "none";
+                category.style.display = "block";
+                submit.style.display = "block";
+            }
+        }
+
+
+    </script>
+</body>
+
+</html>

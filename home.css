@@ -1,0 +1,108 @@
+.container{
+    width: 95%;
+    margin: auto;
+    padding: 5px;
+    background-color: white;
+}
+
+.container .heading{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+.heading .logo{
+    width: 20%;
+}
+
+.heading .uniname{
+    width: 80%;
+}
+
+.logo img{
+    width: 200px;
+    height: 200px;
+}
+
+.uniname h1{
+    width: 90%;
+    color: rgb(1, 1, 64);
+    text-shadow: 1px 0px 2px;
+}
+
+.border-line{
+    width: 95%;
+    border: 4px solid rgb(1, 1, 64);
+    margin: auto;
+    border-radius: 10px;
+}
+
+.heading1{
+    width: 40%;
+    height: 50px;
+    margin: 15px auto;
+    background-color: rgb(1, 1, 64);
+    border-radius: 3px;
+}
+
+.heading1 h1{
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+.container2{
+    width: 95%;
+    height: 450px;
+    margin: auto;
+    padding: 5px;
+    background-color: white;
+}
+.card
+{
+    width: 50%;
+    height: 400px;
+    margin-top: 50px;
+    border: 10px solid rgb(1, 1, 64);
+    margin: auto;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card:hover{
+    border: 15px solid rgb(1, 1, 64);
+    transition: 0.5s;
+    border-radius: 20px;
+}
+
+.card a{
+    border: 1px solid black;
+    padding: 15px 30px;
+    margin: 20px;
+    font-size: large;
+    font-family: sans-serif;
+    border-radius: 10px;
+    text-decoration: none;   
+    color: rgb(1, 1, 64); 
+}
+.card a:hover{
+    background-color: rgb(1, 1, 64);
+    color: white;
+    transition: 0.5s;
+    scale: 1.02;
+
+}
+.fotter{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(1, 1, 64);
+    margin-top: 40px;
+}
+.fotter p{
+    color: white;
+    text-align: center;
+}
